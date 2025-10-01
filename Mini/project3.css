@@ -1,0 +1,137 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 40px;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+}
+
+#header {
+    height: 13%;
+    width: 100%;
+    position: fixed;
+    background-color: rgb(222, 224, 253);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#fakeheader {
+    height: 13%;
+    width: 100%;
+    background-color: white;
+}
+
+#logo {
+    height: 80%;
+}
+
+#logo img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.texts {
+    color: rgb(30, 2, 132);
+    display: flex;
+}
+
+.texts:hover {
+    color: rgb(48, 157, 247);
+}
+
+#contact {
+    font-weight: lighter;
+}
+
+.icon {
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.icon:hover {
+    background-color: rgb(35, 155, 194);
+}
+
+#login {
+    padding: 10px;
+    border-radius: 50px;
+    display: flex;
+    background-color: rgb(109, 92, 177);
+}
+
+#login:hover {
+    background-color: rgb(35, 155, 194);
+}
+
+#try {
+    background-color: darkgreen;
+    padding: 20px 30px;
+    color: white;
+}
+
+#try:hover {
+    background-color: rgb(1, 50, 1);
+}
+
+#page1 {
+    height: 87%;
+    width: 100%;
+}
+
+#strip {
+    width: 100%;
+    height: 8%;
+    background-color: rgb(3, 3, 103);
+    color: white;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+#strip p:hover {
+    color: yellow;
+}
+
+#strip p {
+    font-weight: bold;
+}
+
+#content {
+    width: 100%;
+    height: 76%;
+    background-color: red;
+}
+
+#line {
+    width: 100%;
+    height: 16%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(71, 71, 236);
+}
+
+#line h1 {
+    font-weight: bolder;
+}
+
+#page2 {
+    height: 87%;
+    width: 100%;
+    background-color: rgb(240, 154, 234);
+}
